@@ -1,0 +1,5 @@
+name: DeathHeadUnban
+version: 1.0
+main: me.deathhead.DeathHeadUnban
+api-version: '1.21'
+author: ChatGPT
